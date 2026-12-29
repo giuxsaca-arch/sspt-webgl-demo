@@ -12,7 +12,7 @@ Demo giocabile di path tracing in screen space con livelli di qualita automatici
 | Camminare | slide con due dita | WASD, rotella o tasto destro |
 | Lanciare una sfera luminosa | tocco | clic |
 
-I pulsanti in basso cambiano livello, "Clear" toglie le sfere. Opzione nell'indirizzo: `?tier=ultra`, `high`, `medium`, `low`, `lite`, `off`.
+I pulsanti in basso cambiano livello, "Clear" toglie le sfere, "Voxel" mostra il mondo a voxel da cui arriva la luce fuori campo (in rosso i blocchi che si stanno aggiornando; in alto quanti sono su 1024). Opzione nell'indirizzo: `?tier=ultra`, `high`, `medium`, `low`, `lite`, `off`.
 
 ## Crediti
 
